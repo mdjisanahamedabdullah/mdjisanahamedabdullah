@@ -57,6 +57,61 @@ fun_fact: "I turn coffee into code ☕"
 
 ---
 
+### 🎓 Education
+
+| Institution | Degree | Duration | Details |
+|-------------|--------|----------|---------|
+| <img src="https://img.shields.io/badge/North%20Western%20University-003366?style=flat-square&logo=university&logoColor=white" alt="NWU" height="20"/> **North Western University** | **BSc in Computer Science & Engineering** | 2025 — 2029 (Expected) | Khulna, Bangladesh • CSE Undergraduate |
+| <img src="https://img.shields.io/badge/HSC-4CAF50?style=flat-square&logo=graduation-cap&logoColor=white" alt="HSC" height="20"/> **Higher Secondary Certificate** | **Science** | 2022 | GPA: 4.54 |
+| <img src="https://img.shields.io/badge/SSC-2196F3?style=flat-square&logo=graduation-cap&logoColor=white" alt="SSC" height="20"/> **Secondary School Certificate** | **Science** | 2020 | GPA: 5.00 |
+
+---
+
+### 💼 Experience & Leadership
+
+| Role | Organization | Duration | Highlights |
+|------|--------------|----------|------------|
+| <img src="https://img.shields.io/badge/IT%20Support-FF6B35?style=flat-square&logo=tools&logoColor=white" alt="IT Support" height="20"/> **IT Support (Part-time)** | Bangladesh Institute of Building Design & Engineering (BIBDE) | Jul 2026 — Present | Software installation, troubleshooting, documentation |
+| <img src="https://img.shields.io/badge/Executive%20Member-9C27B0?style=flat-square&logo=users&logoColor=white" alt="Executive" height="20"/> **Executive Member** | Comptron, Computer Club, NWU | 2025 — Mid 2026 | Promoted CSE Fest 2025 (80+ participants), stage decoration, volunteer coordination, **Special Award: Top Social Media Marketing** |
+| <img src="https://img.shields.io/badge/Class%20Representative-00BCD4?style=flat-square&logo=user-check&logoColor=white" alt="Class Rep" height="20"/> **Class Representative** | Spring 2025 Batch, Section A, NWU | Spring 2026 — Present | Represented 30 students, managed notices, resolved exam scheduling |
+| <img src="https://img.shields.io/badge/Private%20Tutor-FF9800?style=flat-square&logo=chalkboard-teacher&logoColor=white" alt="Tutor" height="20"/> **Private Tutor** | Self-employed | Spring 2025 — Present | Science, English, Biology, ICT for 5 students (Class 9-10) — **All achieved GPA 5.00** |
+| <img src="https://img.shields.io/badge/Invigilator-607D8B?style=flat-square&logo=clipboard-check&logoColor=white" alt="Invigilator" height="20"/> **Invigilator** | Math Olympiad | 2025 | Exam hall supervision, script collection & checking |
+| <img src="https://img.shields.io/badge/Shop%20Assistant-795548?style=flat-square&logo=store&logoColor=white" alt="Shop Assistant" height="20"/> **Shop Assistant (Part-time)** | Inam Motors (Family Business) | 2020 — 2021 | Sales, accounts, credit records, inventory management |
+
+---
+
+### 🛠️ Projects
+
+| Project | Description | Tech Stack | Status |
+|---------|-------------|------------|--------|
+| <img src="https://img.shields.io/badge/Smart%20Prepaid%20Electricity%20Meter%20Information%20System-1E88E5?style=flat-square&logo=flash-on&logoColor=white" alt="SPEMIS" height="20"/> **Smart Prepaid Electricity Meter Information System (SPEMIS)** | Course project (team of 2) — Database, login, billing, recharge, interface | `Java` `MySQL` | ✅ Completed |
+| <img src="https://img.shields.io/badge/Blood%20Donation%20Management%20System-E53935?style=flat-square&logo=heart-pulse&logoColor=white" alt="Blood Donation" height="20"/> **Blood Donation Management System** | Course project (team of 2) — Database, login, donor search by blood group, interface | `Java` `MySQL` | 🚧 In Progress |
+
+---
+
+### 🧠 Skills & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,mysql,git,github,linux,vscode" />
+</p>
+
+| Category | Technologies |
+|----------|--------------|
+| **Programming** | <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="18"/> |
+| **Web** | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="18"/> |
+| **Database** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="18"/> |
+| **Tools & Platforms** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="18"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" height="18"/> |
+| **Languages** | Bangla (Native) • English (Professional) |
+
+---
+
+### 🏅 Achievements
+
+- 🥇 **Special Award** — Top Contribution to Social Media Marketing, CSE Fest 2025 (North Western University)
+- 💻 **Programming Contest Participant** — CSE Fest 2025 (Team of 4)
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
