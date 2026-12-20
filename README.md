@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=680&lines=Hi%2C+I'm+Md.+Jisan+Ahamed;CSE+Undergraduate+%C2%B7+North+Western+University;Building+reliable+websites+%26+software+systems." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Md.+Jisan+Ahamed;CSE+Undergraduate+%C2%B7+North+Western+University;Building+reliable+websites+%26+software+systems." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -104,7 +104,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdjisanahamedabdullah&theme=tokyonight&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdjisanahamedabdullah&theme=tokyonight" alt="Profile details and contribution graph" />
 </p>
 
 ---
@@ -139,5 +139,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=36BCF7,7C3AED,EC4899&height=100&section=footer&animation=fadeIn" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:7C3AED,100:EC4899&height=100&section=footer" alt="Footer" />
 </p>
