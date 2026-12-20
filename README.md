@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Md+Jisan+Ahamed+Abdullah;Full+Stack+Developer;Open+Source+Enthusiast;Problem+Solver" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Md+Jisan+Ahamed+Abdullah;building+reliable+websites+%26+software+systems." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,30 +16,28 @@
 
 ---
 
-### 🚀 About Me
+### 👤 About Me
 
-```yaml
-name: "Md Jisan Ahamed Abdullah"
-pronouns: "he/him"
-location: "Bangladesh 🇧🇩"
-current_focus: "Full Stack Development, Cloud & DevOps"
-learning: "System Design, Kubernetes, Rust"
-fun_fact: "I turn coffee into code ☕"
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/North%20Western%20University-003366?style=flat-square&logo=university&logoColor=white" alt="NWU" height="20"/> 
+  <strong>Md. Jisan Ahamed</strong> — building reliable websites & software systems.<br/>
+  📍 Khulna, Bangladesh | 📧 mdjisanahamedabdullah@gmail.com | 📱 +880 1742-043500
+</p>
 
-- 🔭 **Currently working on** — Building scalable web applications & contributing to open source
-- 🌱 **Currently learning** — Advanced Kubernetes, Distributed Systems, Rust
-- 👯 **Looking to collaborate on** — Open source projects, developer tools, SaaS products
-- 💬 **Ask me about** — React, Node.js, TypeScript, Python, Docker, AWS, CI/CD
-- 📫 **How to reach me** — [LinkedIn](https://linkedin.com/in/mdjisanahamedabdullah) · [Twitter](https://twitter.com/mdjisanahamed) · [Email](mailto:mdjisanahamedabdullah@gmail.com)
-- ⚡ **Fun fact** — I debug by talking to rubber ducks 🦆
+<p>
+I study Computer Science and Engineering at North Western University in Khulna. Most of my software work so far centers on desktop applications built with Java and local MySQL — designing normalized tables, login flows, search, and billing logic that actually work end to end.
+</p>
+
+<p>
+Outside coursework, I work part-time in IT support at BIBDE installing software and writing guides for students, represent my class section in talks with faculty, and tutor five Class 9–10 students each week. Earlier, I served on the executive board of the Comptron Computer Club and helped run CSE Fest 2025.
+</p>
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,ts,js,python,go,rust,docker,kubernetes,aws,gcp,postgres,mongodb,redis,graphql,tailwind,git,github,githubactions,linux,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,mysql,git,github,linux,vscode" />
 </p>
 
 <details>
@@ -47,68 +45,53 @@ fun_fact: "I turn coffee into code ☕"
 
 | Category | Technologies |
 |----------|--------------|
-| **Frontend** | React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, Redux, Zustand |
-| **Backend** | Node.js, Express, Python (FastAPI, Django), Go, REST APIs, GraphQL, WebSockets |
-| **Databases** | PostgreSQL, MongoDB, Redis, MySQL, SQLite, Prisma, Drizzle ORM |
-| **DevOps & Cloud** | Docker, Kubernetes, AWS (EC2, S3, Lambda, RDS), GCP, GitHub Actions, CI/CD, Terraform |
-| **Tools & Others** | Git, VS Code, Figma, Postman, Insomnia, Jira, Notion, Linux, Nginx |
+| **Programming** | <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="18"/> |
+| **Database & Web** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" height="18"/> |
+| **Tools & Platforms** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="18"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" height="18"/> |
+| **Languages** | Bangla (Native) • English (Professional) |
 
 </details>
 
 ---
 
-### 🎓 Education
+### 🎓 Education & Achievements
 
-| Institution | Degree | Duration | Details |
-|-------------|--------|----------|---------|
-| <img src="https://img.shields.io/badge/North%20Western%20University-003366?style=flat-square&logo=university&logoColor=white" alt="NWU" height="20"/> **North Western University** | **BSc in Computer Science & Engineering** | 2025 — 2029 (Expected) | Khulna, Bangladesh • CSE Undergraduate |
-| <img src="https://img.shields.io/badge/HSC-4CAF50?style=flat-square&logo=graduation-cap&logoColor=white" alt="HSC" height="20"/> **Higher Secondary Certificate** | **Science** | 2022 | GPA: 4.54 |
-| <img src="https://img.shields.io/badge/SSC-2196F3?style=flat-square&logo=graduation-cap&logoColor=white" alt="SSC" height="20"/> **Secondary School Certificate** | **Science** | 2020 | GPA: 5.00 |
+| Qualification | Institution | Year | Details |
+|--------------|-------------|------|---------|
+| <img src="https://img.shields.io/badge/BSc%20CSE-003366?style=flat-square&logo=graduation-cap&logoColor=white" height="20"/> **BSc in Computer Science & Engineering** | North Western University, Khulna | 2025 — 2029 (Expected) | Undergraduate • CSE Department |
+| <img src="https://img.shields.io/badge/HSC-4CAF50?style=flat-square&logo=graduation-cap&logoColor=white" height="20"/> **Higher Secondary Certificate** | Science Group | 2022 | GPA: 4.54 |
+| <img src="https://img.shields.io/badge/SSC-2196F3?style=flat-square&logo=graduation-cap&logoColor=white" height="20"/> **Secondary School Certificate** | Science Group | 2020 | GPA: 5.00 |
+
+**Achievements:**
+- 🥇 Special Award — Top Contribution to Social Media Marketing, CSE Fest 2025 (North Western University)
+- 💻 Participated in CSE Fest 2025 Programming Contest (Team of 4, Nov 2025)
+- 📚 All 5 private tuition students achieved GPA 5.00 in SSC & annual exams
 
 ---
 
-### 💼 Experience & Leadership
+### 💼 Experience & Activities
 
 | Role | Organization | Duration | Highlights |
 |------|--------------|----------|------------|
-| <img src="https://img.shields.io/badge/IT%20Support-FF6B35?style=flat-square&logo=tools&logoColor=white" alt="IT Support" height="20"/> **IT Support (Part-time)** | Bangladesh Institute of Building Design & Engineering (BIBDE) | Jul 2026 — Present | Software installation, troubleshooting, documentation |
-| <img src="https://img.shields.io/badge/Executive%20Member-9C27B0?style=flat-square&logo=users&logoColor=white" alt="Executive" height="20"/> **Executive Member** | Comptron, Computer Club, NWU | 2025 — Mid 2026 | Promoted CSE Fest 2025 (80+ participants), stage decoration, volunteer coordination, **Special Award: Top Social Media Marketing** |
-| <img src="https://img.shields.io/badge/Class%20Representative-00BCD4?style=flat-square&logo=user-check&logoColor=white" alt="Class Rep" height="20"/> **Class Representative** | Spring 2025 Batch, Section A, NWU | Spring 2026 — Present | Represented 30 students, managed notices, resolved exam scheduling |
-| <img src="https://img.shields.io/badge/Private%20Tutor-FF9800?style=flat-square&logo=chalkboard-teacher&logoColor=white" alt="Tutor" height="20"/> **Private Tutor** | Self-employed | Spring 2025 — Present | Science, English, Biology, ICT for 5 students (Class 9-10) — **All achieved GPA 5.00** |
-| <img src="https://img.shields.io/badge/Invigilator-607D8B?style=flat-square&logo=clipboard-check&logoColor=white" alt="Invigilator" height="20"/> **Invigilator** | Math Olympiad | 2025 | Exam hall supervision, script collection & checking |
-| <img src="https://img.shields.io/badge/Shop%20Assistant-795548?style=flat-square&logo=store&logoColor=white" alt="Shop Assistant" height="20"/> **Shop Assistant (Part-time)** | Inam Motors (Family Business) | 2020 — 2021 | Sales, accounts, credit records, inventory management |
+| <img src="https://img.shields.io/badge/IT%20Support-FF6B35?style=flat-square&logo=tools&logoColor=white" height="20"/> **IT Support (Part-time)** | Bangladesh Institute of Building Design & Engineering (BIBDE) | Jul 2026 — Present | Software installation, troubleshooting, technical documentation for students |
+| <img src="https://img.shields.io/badge/Executive%20Member-9C27B0?style=flat-square&logo=users&logoColor=white" height="20"/> **Executive Member** | Comptron, Computer Club · NWU | 2025 — Mid 2026 | Promoted CSE Fest 2025 (80+ participants), stage decoration, volunteer coordination • Special Award: Top Social Media Marketing |
+| <img src="https://img.shields.io/badge/Class%20Representative-00BCD4?style=flat-square&logo=user-check&logoColor=white" height="20"/> **Class Representative** | Spring 2025 Batch, Section A · NWU | Spring 2026 — Present | Represented 30 students • Resolved exam date clashes • Shared class notices |
+| <img src="https://img.shields.io/badge/Private%20Tutor-FF9800?style=flat-square&logo=chalkboard-teacher&logoColor=white" height="20"/> **Private Tutor** | Self-employed | Spring 2025 — Present | Science, English, Biology & ICT for 5 students (Class 9–10) • All achieved GPA 5.00 |
+| <img src="https://img.shields.io/badge/Invigilator-607D8B?style=flat-square&logo=clipboard-check&logoColor=white" height="20"/> **Invigilator** | Math Olympiad | 2025 | Exam hall supervision, script collection & checking |
+| <img src="https://img.shields.io/badge/Shop%20Assistant-795548?style=flat-square&logo=store&logoColor=white" height="20"/> **Shop Assistant (Part-time)** | Inam Motors (Family Business) | 2020 — 2021 | Sales, accounts, credit records, inventory management |
 
 ---
 
-### 🛠️ Projects
+### 🛠️ Projects (with GitHub Repos)
 
-| Project | Description | Tech Stack | Status |
-|---------|-------------|------------|--------|
-| <img src="https://img.shields.io/badge/Smart%20Prepaid%20Electricity%20Meter%20Information%20System-1E88E5?style=flat-square&logo=flash-on&logoColor=white" alt="SPEMIS" height="20"/> **Smart Prepaid Electricity Meter Information System (SPEMIS)** | Course project (team of 2) — Database, login, billing, recharge, interface | `Java` `MySQL` | ✅ Completed |
-| <img src="https://img.shields.io/badge/Blood%20Donation%20Management%20System-E53935?style=flat-square&logo=heart-pulse&logoColor=white" alt="Blood Donation" height="20"/> **Blood Donation Management System** | Course project (team of 2) — Database, login, donor search by blood group, interface | `Java` `MySQL` | 🚧 In Progress |
+| Project | Description | Tech Stack | GitHub | Status |
+|---------|-------------|------------|--------|--------|
+| <img src="https://img.shields.io/badge/Smart%20Prepaid%20Electricity%20Meter-1E88E5?style=flat-square&logo=flash-on&logoColor=white" height="20"/> **Smart Prepaid Electricity Meter Information System (SPEMIS)** | Desktop system for managing prepaid electricity meters — user auth, bill calculation, voucher recharge | `Java` `MySQL` `Swing` `JDBC` `Database Design` | [mdjisanahamedabdullah/spemis](https://github.com/mdjisanahamedabdullah/spemis) | ✅ Completed |
+| <img src="https://img.shields.io/badge/Blood%20Donation%20Management-E53935?style=flat-square&logo=heart-pulse&logoColor=white" height="20"/> **Blood Donation Management System** | Desktop app for managing blood donors, blood group search, donation records | `Java` `MySQL` `Swing` `JDBC` `Search & Filtering` | [mdjisanahamedabdullah/bdms](https://github.com/mdjisanahamedabdullah/bdms) | ✅ Completed |
 
----
-
-### 🧠 Skills & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,mysql,git,github,linux,vscode" />
-</p>
-
-| Category | Technologies |
-|----------|--------------|
-| **Programming** | <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="18"/> |
-| **Web** | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" height="18"/> |
-| **Database** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="18"/> |
-| **Tools & Platforms** | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" height="18"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" height="18"/> <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" height="18"/> |
-| **Languages** | Bangla (Native) • English (Professional) |
-
----
-
-### 🏅 Achievements
-
-- 🥇 **Special Award** — Top Contribution to Social Media Marketing, CSE Fest 2025 (North Western University)
-- 💻 **Programming Contest Participant** — CSE Fest 2025 (Team of 4)
+**What was built:**
+- **SPEMIS**: Normalized MySQL schema (users, meters, tariffs, readings, bills, recharges); role-based login with JDBC; automated bill calculation & prepaid recharge; clean Java Swing desktop interface
+- **Blood Donation System**: Structured MySQL database (donors, blood inventory, donation records, requests); fast donor filtering/search by blood group/availability; secure login & role-aware management; intuitive Java Swing interface
 
 ---
 
@@ -138,18 +121,6 @@ fun_fact: "I turn coffee into code ☕"
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdjisanahamedabdullah&theme=tokyonight&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="Activity graph" />
 </p>
-
----
-
-### 🌟 Featured Projects
-
-| Project | Description | Tech | Stars |
-|---------|-------------|------|-------|
-| [**Project Name**](https://github.com/mdjisanahamedabdullah/project-name) | Brief description of what this project does | `React` `Node.js` `PostgreSQL` | ⭐ 0 |
-| [**Project Name**](https://github.com/mdjisanahamedabdullah/project-name) | Brief description of what this project does | `Python` `FastAPI` `Docker` | ⭐ 0 |
-| [**Project Name**](https://github.com/mdjisanahamedabdullah/project-name) | Brief description of what this project does | `Go` `Kubernetes` `gRPC` | ⭐ 0 |
-
-> 💡 **Tip:** Pin your best repositories on your GitHub profile to showcase them here!
 
 ---
 
@@ -184,16 +155,10 @@ fun_fact: "I turn coffee into code ☕"
 
 ---
 
-### 💡 Favorite Quote
-
-> **"Code is like humor. When you have to explain it, it's bad."** — Cory House
-
----
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=36BCF7,7C3AED,EC4899&height=100&section=footer&animation=fadeIn" alt="Footer" />
 </p>
 
 <p align="center">
-  <sub>Built with ❤️ using <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme">awesome-github-profile-readme</a> as inspiration</sub>
+  <sub>Built with ❤️ — authentic to my portfolio at <a href="https://mdjisanahamedabdullah-portfolio.vercel.app/">mdjisanahamedabdullah-portfolio.vercel.app</a></sub>
 </p>
