@@ -1,110 +1,92 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:0EA5E9&height=170&section=header&text=Md.%20Jisan%20Ahamed&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=CSE%20Undergraduate%20%C2%B7%20North%20Western%20University%2C%20Khulna&descSize=16&descAlignY=60&descColor=E0F2FE" width="100%" alt="Md. Jisan Ahamed Header Banner" />
+</div>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=760&lines=Hi%2C+I%27m+Md.+Jisan+Ahamed;CSE+Undergraduate+%C2%B7+North+Western+University;Building+reliable+websites+%26+software+systems." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+practical+software+with+Java+%26+MySQL;IT+Support+%40+BIBDE+%C2%B7+Problem+Solver+%26+Quick+Learner;Open+to+Software+%26+IT+Internships+(Onsite+%2F+Remote)" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://mdjisanahamedabdullah-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0A66C2?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://mdjisanahamedabdullah-portfolio.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://github.com/mdjisanahamedabdullah">
-    <img src="https://komarev.com/ghpvc/?username=mdjisanahamedabdullah&color=36BCF7&style=flat-square&label=Profile+Views" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/md-jisan-ahamed-abdullah-7b2501379" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/mdjisanahamedabdullah?tab=followers">
-    <img src="https://img.shields.io/github/followers/mdjisanahamedabdullah?label=Followers&style=flat-square&color=36BCF7" alt="Followers" />
+  <a href="mailto:mdjisanahamedabdullah@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=mdjisanahamedabdullah&color=0EA5E9&style=flat-square&label=Profile+Views" alt="Profile Views" />
 </p>
 
 ---
 
-### 👤 About Me
+### 👨‍💻 About Me
 
-<p>
-  <strong>Md. Jisan Ahamed</strong> — Computer Science & Engineering Undergraduate at <strong>North Western University, Khulna</strong>.<br/>
-  📍 Khulna, Bangladesh · 📧 <a href="mailto:mdjisanahamedabdullah@gmail.com">mdjisanahamedabdullah@gmail.com</a> · 🌐 <a href="https://mdjisanahamedabdullah-portfolio.vercel.app/">Portfolio</a>
-</p>
+I'm a **Computer Science & Engineering undergraduate** at **North Western University, Khulna** (2025–2029), focused on building reliable, database-backed software and solving real-world IT problems.
 
-<p>
-  Most of my software work so far centers on desktop applications built with <strong>Java</strong> and local <strong>MySQL</strong> — designing normalized tables, login flows, search, and billing logic that work end to end.
-</p>
-
-<p>
-  Outside coursework, I work part-time in IT support at <strong>BIBDE</strong> installing software and writing guides for students, represent my class section in talks with faculty, and tutor five Class 9–10 students each week. Earlier, I served on the executive board of the <strong>Comptron Computer Club</strong> and helped run <strong>CSE Fest 2025</strong>.
-</p>
-
-<p>
-  🔎 <em>Open to entry-level or internship roles in software or IT (Khulna onsite &amp; remote).</em>
-</p>
+- 🔭 **Core Focus:** Desktop software development with **Java**, **Swing**, **JDBC**, and normalized **MySQL** databases
+- 💼 **Current Role:** Part-time **IT Support** at **BIBDE** — software installation, troubleshooting, and student technical guides
+- 🌱 **Currently Exploring:** Modern web development (**TypeScript**, **React**, **Vite**) and clean software engineering practices
+- 🤝 **Leadership:** Class Representative (Spring 2025 Batch, Section A) & former Executive Member at **Comptron Computer Club**
+- 🎯 **Open To:** Entry-level or internship roles in **Software Development** or **IT Support** (Khulna onsite & remote)
+- 📍 **Location:** Khulna, Bangladesh · 🌐 **Languages:** Bangla (Native), English (Professional)
 
 ---
 
-### 🛠️ Skills
+### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,html,mysql,git,github" alt="Skills Icons" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,mysql,html,ts,react,vite,tailwind,git,github,maven&theme=dark" alt="Tech Stack Icons" />
 </p>
 
-| Category | Skills |
-|----------|--------|
-| **Programming** | <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white" height="18" alt="C"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="18" alt="C++"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" height="18" alt="Java"/> |
-| **Database & Web** | <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" height="18" alt="MySQL"/> <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" height="18" alt="HTML"/> `Database Design (ER Modeling & Normalization)` |
-| **IT & Support** | Software Installation &amp; Troubleshooting · Technical Documentation |
-| **Languages** | Bangla (Native) · English (Professional) |
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `C` `C++` `Java` `TypeScript` |
+| **Database & Modeling** | `MySQL` `ER Modeling` `Normalization` `JDBC` |
+| **Desktop & Web** | `Java Swing` `HTML` `React` `Vite` `Tailwind CSS` |
+| **Tools & IT Support** | `Git` `GitHub` `Maven` `Troubleshooting` `Technical Documentation` |
 
 ---
 
-### 💻 Projects
+### 🚀 Featured Projects
 
-| Project | Description | Tech Stack | Repo | Status |
-|---------|-------------|------------|------|--------|
-| **Smart Prepaid Electricity Meter Information System (SPEMIS)** | Course project (team of 2) — Desktop app with normalized schema, role-based login, slab-based bill calculation, and prepaid recharge | `Java` `MySQL` `Swing` `JDBC` | [spemis](https://github.com/mdjisanahamedabdullah/spemis) | ✅ Completed |
-| **Blood Donation Management System (BDMS)** | Course project (team of 2) — Desktop app for donor management, blood group search, inventory tracking, and donation records | `Java` `MySQL` `Swing` `JDBC` | [bdms](https://github.com/mdjisanahamedabdullah/bdms) | ✅ Completed |
-| **Personal Portfolio Website** | Portfolio showcasing projects, experience, skills, and downloadable resume | [Live Site](https://mdjisanahamedabdullah-portfolio.vercel.app/) | [portfolio](https://github.com/mdjisanahamedabdullah/mdjisanahamedabdullah-portfolio) | ✅ Live |
-
----
-
-### 💼 Experience & Activities
-
-| Role | Organization | Duration | Highlights |
-|------|--------------|----------|------------|
-| <img src="https://img.shields.io/badge/IT%20Support-FF6B35?style=flat-square&logoColor=white" height="18" alt="IT Support"/> **IT Support (Part-time)** | Bangladesh Institute of Building Design &amp; Engineering (BIBDE) | Jul 2026 — Present | Software installation, phone/online troubleshooting, student installation guides |
-| <img src="https://img.shields.io/badge/Executive%20Member-9C27B0?style=flat-square&logoColor=white" height="18" alt="Executive Member"/> **Executive Member** | Comptron, Computer Club · NWU | 2025 — Mid 2026 | Promoted CSE Fest 2025 (80+ participants), stage decoration &amp; volunteer coordination · **Special Award: Top Social Media Marketing** |
-| <img src="https://img.shields.io/badge/Class%20Rep-00BCD4?style=flat-square&logoColor=white" height="18" alt="Class Rep"/> **Class Representative** | Spring 2025 Batch, Section A · NWU | Spring 2026 — Present | Represented 30 students with faculty, shared notices, resolved exam date clashes |
-| <img src="https://img.shields.io/badge/Private%20Tutor-FF9800?style=flat-square&logoColor=white" height="18" alt="Private Tutor"/> **Private Tutor** | Self-employed | Spring 2025 — Present | Taught Science, English, Biology &amp; ICT to 5 students (Class 9–10) — **All achieved GPA 5.00** |
-| <img src="https://img.shields.io/badge/Invigilator-607D8B?style=flat-square&logoColor=white" height="18" alt="Invigilator"/> **Invigilator** | Math Olympiad | 2025 | Exam hall supervision, script distribution, collection &amp; checking |
-| <img src="https://img.shields.io/badge/Shop%20Assistant-795548?style=flat-square&logoColor=white" height="18" alt="Shop Assistant"/> **Shop Assistant (Part-time)** | Inam Motors (Family Business) | 2020 — 2021 | Sales, accounts, credit records, stock checking &amp; ordering |
+| Project | Highlights | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Smart Prepaid Electricity Meter Information System (SPEMIS)** | Desktop app featuring normalized database schema, role-based login, slab-based billing calculation, and prepaid recharge workflow *(team of 2)* | `Java` `Swing` `JDBC` `MySQL` `Maven` | [Repository](https://github.com/mdjisanahamedabdullah/spemis) |
+| **Blood Donation Management System (BDMS)** | Desktop application for donor registration, blood group search, inventory tracking, and donation history management *(team of 2)* | `Java` `Swing` `JDBC` `MySQL` `Maven` | [Repository](https://github.com/mdjisanahamedabdullah/bdms) |
+| **Personal Portfolio Website** | Interactive developer portfolio showcasing projects, experience, skills, and downloadable resume | `React` `TypeScript` `Vite` `Tailwind CSS` | [Live Demo](https://mdjisanahamedabdullah-portfolio.vercel.app/) · [Repo](https://github.com/mdjisanahamedabdullah/mdjisanahamedabdullah-portfolio) |
 
 ---
 
-### 🎓 Education
+### 💼 Experience & Leadership
 
-| Qualification | Institution | Year | Details |
-|--------------|-------------|------|---------|
-| **BSc in Computer Science &amp; Engineering** | North Western University, Khulna | Spring 2025 — 2029 (Expected) | Undergraduate |
-| **HSC, Science** | — | 2022 | GPA 4.54 |
-| **SSC, Science** | — | 2020 | GPA 5.00 |
-
----
-
-### 🏅 Achievements
-
-- 🥇 **Special Award** — Top contribution to social media marketing, CSE Fest 2025
-- 💻 **Programming Contest Participant** — CSE Fest 2025 (team of 4, Nov 2025)
+| Role | Organization | Period | Key Impact |
+| :--- | :--- | :--- | :--- |
+| **IT Support (Part-time)** | Bangladesh Institute of Building Design & Engineering (BIBDE) | Jul 2026 – Present | Installed software, handled phone/online troubleshooting, and wrote student setup guides |
+| **Class Representative** | NWU · Spring 2025 Batch, Section A | Spring 2026 – Present | Liaison between 30 students and faculty; coordinated notices and resolved exam scheduling clashes |
+| **Executive Member** | Comptron Computer Club · NWU | 2025 – Mid 2026 | Promoted **CSE Fest 2025** (80+ participants) and coordinated stage & volunteers · **Top Social Media Marketing Award** |
+| **Private Tutor** | Self-employed | Spring 2025 – Present | Mentored 5 Class 9–10 students in ICT, Science & English — all achieved **GPA 5.00** |
 
 ---
 
-### 📊 GitHub Stats
+### 🎓 Education & Achievements
+
+- 🎓 **BSc in Computer Science & Engineering** — North Western University, Khulna *(Spring 2025 – 2029 Expected)*
+- 📚 **HSC (Science)** — 2022 · GPA `4.54` &nbsp;|&nbsp; **SSC (Science)** — 2020 · GPA `5.00`
+- 🥇 **Special Award** — Top contribution to social media marketing, *CSE Fest 2025*
+- 💻 **Programming Contest Participant** — *CSE Fest 2025* (team of 4, Nov 2025)
+
+---
+
+### 🐍 Contribution Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mdjisanahamedabdullah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdjisanahamedabdullah&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdjisanahamedabdullah&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdjisanahamedabdullah&theme=tokyonight" alt="Profile details and contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdjisanahamedabdullah/mdjisanahamedabdullah/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mdjisanahamedabdullah/mdjisanahamedabdullah/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/mdjisanahamedabdullah/mdjisanahamedabdullah/output/github-contribution-grid-snake.svg" />
+  </picture>
 </p>
 
 ---
@@ -113,10 +95,13 @@
 
 <p align="center">
   <a href="https://mdjisanahamedabdullah-portfolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/md-jisan-ahamed-abdullah-7b2501379" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mdjisanahamedabdullah@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://x.com/mdjisanahamed01" target="_blank">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
@@ -133,11 +118,8 @@
   <a href="https://wa.me/8801742043500" target="_blank">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
   </a>
-  <a href="mailto:mdjisanahamedabdullah@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:7C3AED,100:EC4899&height=100&section=footer" alt="Footer" />
-</p>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1D4ED8,100:0F172A&height=90&section=footer" width="100%" alt="Footer Banner" />
+</div>
